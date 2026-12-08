@@ -32,8 +32,13 @@ body{
 }
 
 .search-box{
-    padding: 15px 30px;
+    padding: 7px 30px;
+    background-color:rgb(147, 238, 238);;
+    border: none;
+    border-radius:20px ;
 }
+
+
 /* .search-box{
     display: flex;
     height: 3.5vh;
