@@ -1,0 +1,59 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: rgb(202, 242, 242);
+}
+
+.navbar {
+    margin-top: 5px;
+    border-bottom: 3px solid rgba(85, 58, 58, 0.08);
+}
+.nav-container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: auto;
+    padding:15px ;
+}
+
+.brnd-name {
+    font-size: 1.8rem;
+    font-weight: bold;
+    color:darkslategrey;
+    text-decoration: none;
+    margin-left: 50px;
+}
+.brnd-name span{
+    color:black;
+}
+
+.search-box{
+    padding: 15px 30px;
+}
+/* .search-box{
+    display: flex;
+    height: 3.5vh;
+    width: 320px;
+    padding: 20px;
+    border: none;
+    border-radius:20px;
+} */
+
+.links-container .links{
+    display: flex;
+    align-items: center;
+    gap: 5rem;
+    list-style: none;
+}
+
+.links-container .links a {
+    color: inherit;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.2s ease;
+    font-size: larger;
+}
