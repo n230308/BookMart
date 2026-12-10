@@ -4,25 +4,35 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>BookMart: Explore Books and Audio Books</title>
-    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="css/navbar.css">
+    <link rel="stylesheet" href="css/main.css">
 </head>
 <body>
-    <nav class="navbar">
-        <div class="nav-container">
+    <header class="navbar">
+        <nav class="nav-container" aria-label="Main Navigation">
             <a href="#" class="brnd-name">BookMart<span>.</span></a>
-            <div class="search-box">
-                <input type="text" class="search" placeholder="search your book..">
-                <button class="srch-btn">Search</button>
-            </div>
+
+            <form class="search-box" role="search">
+                <input
+                    type="search"
+                    class="searchplc"
+                    placeholder="Search your book..."
+                    aria-label="Search books and audiobooks"
+                >
+                <button type="submit" class="srch-btn">Search</button>
+            </form>
+
             <div class="links-container">
                 <ul class="links">
-                    <a href="#About"><li>About</li></a>
-                    <a href="#Cart"><li>My cart</li></a>
-                    <a href="#contact"><li>contact</li></a>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#cart">My Cart</a></li>
+                    <li><a href="#contact">Contact</a></li>
                 </ul>
             </div>
-        </div>
-    </nav>
-    <script src="/JS/script.js"></script>
+        </nav>
+    </header>
+
+
+    <script src="js/script.js"></script>
 </body>
 </html>

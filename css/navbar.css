@@ -1,0 +1,113 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: rgb(202, 242, 242);
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    color: #1f2933;
+}
+
+.navbar {
+    border-bottom: 3px solid rgba(85, 58, 58, 0.08);
+    padding: 1rem 2rem;
+}
+
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.brnd-name {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: darkslategrey;
+    text-decoration: none;
+}
+
+.brnd-name span {
+    color: #000;
+}
+
+.search-box {
+    display: flex;
+    align-items: center;
+    padding: 2px;
+    background-color: rgb(135, 192, 230);
+    border-radius: 999px;
+}
+
+.searchplc {
+    height: 2.25rem;
+    width: 260px;
+    padding: 0 15px;
+    border: none;
+    border-radius: 999px 0 0 999px;
+    font-size: 0.95rem;
+}
+
+.searchplc:focus {
+    outline: 2px solid darkslategrey;
+    outline-offset: -2px;
+}
+
+.srch-btn {
+    height: 2.25rem;
+    padding: 0 16px;
+    border: none;
+    border-radius: 0 999px 999px 0;
+    background-color: darkslategrey;
+    color: #fff;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.srch-btn:hover {
+    background-color: #1d3232;
+}
+
+.links-container .links {
+    display: flex;
+    align-items: center;
+    gap: 2.5rem;
+    list-style: none;
+}
+
+.links-container .links a {
+    color: darkslategrey;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 1.1rem;
+    transition: color 0.2s ease;
+}
+
+.links-container .links a:hover {
+    color: #000;
+}
+
+@media (max-width: 768px) {
+    .nav-container {
+        justify-content: center;
+    }
+
+    .search-box {
+        order: 3;
+        width: 100%;
+    }
+
+    .searchplc {
+        width: 100%;
+    }
+
+    .links-container .links {
+        gap: 1.5rem;
+    }
+}
